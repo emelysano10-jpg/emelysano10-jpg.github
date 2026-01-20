@@ -1,0 +1,182 @@
+:root {
+  --primary-blue: #40c4ff;
+  --primary-green: #b2ff59;
+  --warm-orange: #ffab40;
+  --warm-pink: #ff4081;
+  --card-bg: rgba(255, 255, 255, 0.9);
+  --bg-gradient: linear-gradient(135deg, #40c4ff 0%, #b2ff59 100%);
+}
+
+body {
+  margin: 0;
+  font-family: "Outfit", sans-serif;
+  background: var(--bg-gradient);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+/* Marquee */
+.marquee-container {
+  background: var(--warm-pink);
+  color: white;
+  width: 100%;
+  overflow: hidden;
+  padding: 10px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 10;
+}
+
+.marquee {
+  display: flex;
+  width: 200%;
+  animation: marquee 15s linear infinite;
+}
+
+.marquee span {
+  flex: 1;
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Header */
+header {
+  margin-top: 40px;
+  text-align: center;
+}
+
+h1 {
+  font-family: "Fredoka One", cursive;
+  font-size: 5rem;
+  color: white;
+  text-shadow: 4px 4px 0px var(--warm-orange);
+  margin: 0;
+  letter-spacing: 2px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Main Layout */
+.container {
+  display: flex;
+  gap: 40px;
+  margin-top: 50px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+}
+
+.city-box {
+  background: var(--card-bg);
+  border-radius: 30px;
+  padding: 40px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  border: 4px solid white;
+  transition: transform 0.3s ease;
+}
+
+.city-box:hover {
+  transform: translateY(-5px);
+}
+
+.city-box h2 {
+  color: var(--warm-pink);
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.winner-display {
+  background: #f0f0f0;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 20px;
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #333;
+  font-size: 1.2rem;
+  border: 2px dashed #ccc;
+}
+
+.winner-display.winner-found {
+  background: var(--primary-green);
+  color: #333;
+  border: 2px solid var(--primary-green);
+  animation: pop 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+button {
+  background: var(--warm-orange);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 50px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(255, 171, 64, 0.4);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: #ff9100;
+  box-shadow: 0 8px 20px rgba(255, 171, 64, 0.6);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.santo-domingo {
+  border-top: 10px solid var(--primary-blue);
+}
+
+.san-cristobal {
+  border-top: 10px solid var(--primary-green);
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pool Party Sorteo</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Outfit:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="marquee-container">
+      <div class="marquee">
+        <span>Comenta y gana 🎉</span>
+        <span>Comenta y gana 💦</span>
+        <span>Comenta y gana ☀️</span>
+        <span>Comenta y gana 🍹</span>
+        <span>Comenta y gana 🎉</span>
+        <span>Comenta y gana 💦</span>
+        <span>Comenta y gana ☀️</span>
+        <span>Comenta y gana 🍹</span>
+      </div>
+    </div>
+
+    <header>
+      <h1>Pool Party</h1>
+      <h3>BEACH CLUB AND EVENTS</h3>
+    </header>
+
+    <main>
+      <div class="container">
+        <div class="city-box santo-domingo">
+          <h2>Santo Domingo</h2>
+          <div class="icon">🏙️</div>
+          <div class="winner-display" id="winner-sd">
+            <span class="placeholder">¿Quién ganará?</span>
+          </div>
+          <button onclick="pickWinner('Santo Domingo', 'winner-sd')">
+            Escoger Ganador
+          </button>
+        </div>
+
+        <div class="city-box san-cristobal">
+          <h2>San Cristobal</h2>
+          <div class="icon">🏞️</div>
+          <div class="winner-display" id="winner-sc">
+            <span class="placeholder">¿Quién ganará?</span>
+          </div>
+          <button onclick="pickWinner('San Cristobal', 'winner-sc')">
+            Escoger Ganador
+          </button>
+        </div>
+      </div>
+    </main>
+
+
+    <script src="app.js"></script>
+  </body>
+</html>
